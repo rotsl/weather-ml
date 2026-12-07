@@ -257,19 +257,19 @@ Shutters will operate automatically using the latest trained model.
 
 | Field | Value |
 |-------|-------|
-| Last retrain (UTC) | 2026-12-05T10:15:35.139592 |
+| Last retrain (UTC) | 2026-12-07T11:00:49.373756 |
 | Active horizon | D_next_6h (6h) |
-| Dataset rows | 24,432 |
-| Data range | 2024-02-22 --> 2026-12-05 |
-| ROC-AUC | 0.7777 |
-| PR-AUC | 0.8980 |
-| Positive rate | 0.3835 |
+| Dataset rows | 24,480 |
+| Data range | 2024-02-22 --> 2026-12-07 |
+| ROC-AUC | 0.7932 |
+| PR-AUC | 0.9014 |
+| Positive rate | 0.3830 |
 | Features used | 34 |
 | CHIRPS training | Enabled |
 | CHIRPS feature count | 17 |
 | CHIRPS raw rows | 0 |
 | CHIRPS feature rows | 16,467 |
-| CHIRPS enriched rows | 24,432 |
+| CHIRPS enriched rows | 24,480 |
 
 _Last updated automatically by GitHub Actions._
 <!-- AUTO_STATUS_END -->
@@ -300,10 +300,10 @@ Future enhancements include rain sensors and limit switches.
 | Field | Value |
 |-------|-------|
 | Horizon | D_next_6h (6h) |
-| Last trained | 2026-12-05T10:15:35.139592 |
+| Last trained | 2026-12-07T11:00:49.373756 |
 | Features | 34 |
 | CHIRPS features | 17 |
-| Positive rate | 0.3835 |
+| Positive rate | 0.3830 |
 
 ---
 
@@ -311,8 +311,8 @@ Future enhancements include rain sensors and limit switches.
 
 | Metric | Latest | Trend |
 |--------|--------|-------|
-| ROC-AUC | 0.7777 | ▂▂▃▁▃▂▂▃▅▅▆▇ |
-| PR-AUC | 0.8980 | ▃▄▄▁▃▂▂▂▅▅▆▇ |
+| ROC-AUC | 0.7932 | ▂▃▁▃▂▂▃▅▅▅▇▇ |
+| PR-AUC | 0.9014 | ▄▄▁▃▂▂▂▅▅▆▇▇ |
 
 ---
 
@@ -332,10 +332,10 @@ Future enhancements include rain sensors and limit switches.
 
 | Field | Value |
 |-------|-------|
-| Rows | 24,432 |
-| Range | 2024-02-22 --> 2026-12-05 |
+| Rows | 24,480 |
+| Range | 2024-02-22 --> 2026-12-07 |
 
-_Last updated: 2026-12-05 10:15 UTC_
+_Last updated: 2026-12-07 11:00 UTC_
 <!-- AUTO_DASHBOARD_END -->
 
 
